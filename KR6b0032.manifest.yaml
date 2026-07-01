@@ -1,0 +1,54 @@
+canonical_identifier: bkk:krp/KR6b0032/v1
+canonical_location: https://kanripo.org/bkk/KR6b0032/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 前世三轉經
+  identifiers:
+    alt_id:
+    - T03n0178
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T03/T03n0178.xml
+    old_id: T03n0178
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: 聖
+  label: 聖
+  source_xml_id: wit4
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6b0032_000.yaml, hash: 'sha256:09066e4d6d1a18699939646e780092551e5bddf965032cad50ddc219fc119dcf'}
+  - {seq: 1, filename: KR6b0032_001.yaml, hash: 'sha256:9772cd0e034894a4b8dec0d8a2c7163259e9e3ecb140a48e10c65769007eb4a1'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6b0032_001.markers.yaml, hash: 'sha256:2e8630c74d20a0277dcea201de89b28065369b6ac3d9d4d41f59f984e0a08b83'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6b0032_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2656
+  label: 前世三轉經
+  type: juan
+  level: 1
+hash: sha256:ae853149d9cd4b547954e095cdbcc08b3059f7e0d0fff8d5fbb813875e1cadc5
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

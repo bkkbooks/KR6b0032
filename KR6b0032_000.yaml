@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6b0032/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 前世三轉經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T03/T03n0178.xml
+    old_id: T03n0178
+hash: sha256:09066e4d6d1a18699939646e780092551e5bddf965032cad50ddc219fc119dcf
