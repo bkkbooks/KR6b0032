@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6b0032_000.yaml, hash: 'sha256:09066e4d6d1a18699939646e780092551e5bddf965032cad50ddc219fc119dcf'}
-  - {seq: 1, filename: KR6b0032_001.yaml, hash: 'sha256:9772cd0e034894a4b8dec0d8a2c7163259e9e3ecb140a48e10c65769007eb4a1'}
+  - {seq: 1, filename: KR6b0032_001.yaml, hash: 'sha256:6d7ae24ef7d721037fd6f6e455e23c4bdd405ce0cf7f1d330bc51591a357f925'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6b0032_001.markers.yaml, hash: 'sha256:2e8630c74d20a0277dcea201de89b28065369b6ac3d9d4d41f59f984e0a08b83'}
+  - {seq: 0, role: markers, filename: assets/KR6b0032_000.markers.yaml, hash: 'sha256:4abf1f813e148051b696a4a4533f3e3f02fc8a58217282133acd2898f66b90f6'}
+  - {seq: 1, role: markers, filename: assets/KR6b0032_001.markers.yaml, hash: 'sha256:735d7bf5c52b5bd15077e1c7a44a74f3786b873f9faf8d2404392007e564b725'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 前世三轉經
   type: juan
   level: 1
-hash: sha256:ae853149d9cd4b547954e095cdbcc08b3059f7e0d0fff8d5fbb813875e1cadc5
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:c23d738cae18cae5a294dfef406241f127ac18a578da020c0d35bc6232d7e604
